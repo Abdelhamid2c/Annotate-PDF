@@ -1,0 +1,38 @@
+            # print(indices)
+            # if len(indices) == 0:
+            #     entry['sn_group'] = ""
+            #     entry['sn_fils_simple'] = str(df_data.iloc[0][sn_col])
+            # else :
+            #     entry['sn_fils_simple'] = str(df_data.loc[indices[0][1][0]][sn_col])
+            #     for idx_combo in indices:
+            #             print(idx_combo)
+            #             sg_values = []    
+            #             if isinstance(idx_combo[1], tuple) and len(idx_combo[1]) > 1:
+            #                     # For index combinations like (201, 262, 341, 364)
+            #                 for idx in idx_combo[1]:
+            #                     if isinstance(idx, (int, np.integer)):
+            #                         if sn_grp in df.columns and pd.notna(df_data.loc[idx][sn_grp]) and str(df_data.loc[idx][sn_grp]).strip() and str(df_data.loc[idx][sn_grp]).lower() != "nan":
+            #                             sg_values.append(str(df_data.loc[idx][sn_grp]))
+            #                         elif 'SN2' in df.columns and pd.notna(df_data.loc[idx]['SN2']) and str(df_data.loc[idx]["SN2"]).strip() and str(df_data.loc[idx]["SN2"]).lower() != "nan":
+            #                             sg_values.append(str(df_data.loc[idx]['SN2']))
+            #             else:
+            #                     # For single indices like (65)
+            #                     print("------------- ")
+            #                     print(idx_combo[1])
+            #                     if isinstance(idx_combo[1], (int, np.integer)):
+            #                         if sn_grp in df.columns and pd.notna(df_data.loc[idx_combo[1][0]][sn_grp]) and str(df_data.loc[idx_combo[1][0]][sn_grp]).strip() and str(df_data.loc[idx_combo[1][0]][sn_grp]).lower() != "nan":
+                                        
+            #                             sg_values.append(str(df_data.loc[idx_combo[1][0]][sn_grp]))
+            #                         elif 'SN2' in df.columns and pd.notna(df_data.loc[idx_combo[1][0]]['SN2']) and str(df_data.loc[idx_combo[1][0]]["SN2"]).strip() and str(df_data.loc[idx_combo[1][0]]["SN2"]).lower() != "nan":
+            #                             sg_values.append(str(df_data.loc[idx_combo[1][0]]['SN2']))
+            #                     elif isinstance(idx_combo[1], tuple) and len(idx_combo[1]) == 1:
+            #                         if sn_grp in df.columns and pd.notna(df_data.loc[idx_combo[1][0]][sn_grp]) and str(df_data.loc[idx_combo[1][0]][sn_grp]).strip() and str(df_data.loc[idx_combo[1][0]][sn_grp]).lower() != "nan":
+            #                             sg_values.append(str(df_data.loc[idx_combo[1][0]][sn_grp]))
+            #                         elif 'SN2' in df.columns and pd.notna(df_data.loc[idx_combo[1][0]]['SN2']) and str(df_data.loc[idx_combo[1][0]]["SN2"]).strip() and str(df_data.loc[idx_combo[1][0]]["SN2"]).lower() != "nan":
+            #                             sg_values.append(str(df_data.loc[idx_combo[1][0]]['SN2']))
+                        
+            #             # Join all SN values with newlines
+            #             entry['sn_group'] = "\n".join(sg_values)
+
+            #     else: 
+            #         entry['sn_fils_simple'] = "Non trouvé"
