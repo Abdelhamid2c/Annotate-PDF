@@ -84,8 +84,8 @@ class YazakiPDFAnnotator(ctk.CTk):
         self.output_path = None
         
         # Variables pour les colonnes par défaut
-        self.circuit_column = "Wire Customer Name"
-        self.sn_column = "SN FILS SIMPLE"
+        self.circuit_column = "Wire Internal Name"
+        self.sn_column = "SN1"
         
         # Créer l'UI
         self.create_ui()
@@ -452,7 +452,7 @@ def extract_circuit_numbers(pdf_path):
 #     return circuit_info
 
 
-def match_with_excel(circuit_info, excel_path, circuit_col='Numéro Circuit', sn_col='SN FILS SIMPLE', sheet_name=None):
+def match_with_excel(circuit_info, excel_path, circuit_col='Wire Internal Name', sn_col='SN1', sheet_name=None):
     """
     Correspondre les numéros de circuit avec le fichier Excel, en utilisant les part numbers si disponibles
     """
@@ -622,7 +622,8 @@ def add_annotations_to_pdf(pdf_path, output_path, annotations):
         
         # Afficher les sn_group uniques en en-tête de la page
         if unique_sn_groups:
-            header_text = f"{'\n'.join(sorted(unique_sn_groups))}"
+            # header_text = f"{'\n'.join(sorted(unique_sn_groups))}"
+            header_text = "\n".join(sorted(unique_sn_groups))
             
             # Position de l'en-tête en fonction de la rotation de la page
             if page_rotation == 0:
