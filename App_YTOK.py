@@ -629,6 +629,7 @@ def match_with_excel(circuit_info, excel_path, circuit_col='Wire Internal Name',
                 entry['sn_fils_simple'] = str(df_data.iloc[0][sn_col])
             else:
                 if sn_grp in df.columns and pd.notna(df_data.loc[indices[0][0]][sn_grp]) and str(df_data.loc[indices[0][0]][sn_grp]).strip() and str(df_data.loc[indices[0][0]][sn_grp]).lower() != "nan":
+                    print("sn_grp found")
                     for idx_combo in indices:
                         sg_values = []    
                         if isinstance(idx_combo, tuple) and len(idx_combo) > 1:
@@ -802,7 +803,7 @@ def add_annotations_to_pdf(pdf_path, output_path, annotations):
             # Déterminer la position en fonction de la position du circuit et de la rotation
             if page_rotation == 0:
                 if is_left_side:
-                    text_point_fils = fitz.Point(x0 - 70, y0 + (y1 - y0)/2)
+                    text_point_fils = fitz.Point(x0 - 100, y0 + (y1 - y0)/2)
                     text_point_group = fitz.Point(x0 - 70, y0 + (y1 - y0)/2 - 12)
                     text_point_fils2 = fitz.Point(x0 - 70, y0 + (y1 - y0)/2 + 12)
                     text_point_group2 = fitz.Point(x0 - 70, y0 + (y1 - y0)/2 + 24)
