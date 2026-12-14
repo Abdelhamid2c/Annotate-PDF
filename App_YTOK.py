@@ -200,7 +200,7 @@ class YazakiPDFAnnotator(ctk.CTk):
         super().__init__()
         
         # Configuration de la fenêtre
-        self.title("Process Drawing App YTOK")
+        self.title("Process Drawing App YTOK - Y2.0.1")
         self.geometry("800x600")
         self.minsize(600, 500)
         ctk.set_appearance_mode("System")  # Modes: "System" (default), "Dark", "Light"
